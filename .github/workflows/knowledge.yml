@@ -65,3 +65,37 @@ jobs:
           name: research-publisher-diagnostics
           path: build-reports/
           if-no-files-found: warn
+
+  # visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance (issue #24) of
+  # the built portal. Blocking: any failing test, failing evidence item or
+  # schema-invalid evidence fails the job.
+  ui-conformance:
+    # Pinned: Playwright 1.56.1 cannot install chromium on ubuntu 26.04 (ubuntu-latest).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install pinned Forma, Folio and Limen
+        run: npm ci
+      - name: Build knowledge
+        run: python3 scripts/knowledge.py build
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+      - name: Run UI conformance
+        env:
+          UI_CONFORMANCE_REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: npm run ui:conformance
+      - name: Upload evidence, results and traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-conformance
+          path: test-results/ui-conformance/
+          if-no-files-found: warn
+          retention-days: 30

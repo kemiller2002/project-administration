@@ -22,10 +22,12 @@ html { scroll-behavior: smooth; }
 .site-header .forma-search__label,
 .site-header .forma-search__status { color: var(--forma-color-text-inverse); }
 
+/* Every destination stays visible: the links wrap onto further rows rather
+   than scrolling sideways out of view (ULI-L06, ULI-L09). */
 nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  overflow-x: auto;
   padding-top: 16px;
 }
 nav a {
@@ -77,7 +79,9 @@ main { padding: 40px 0 72px; min-height: 65vh; }
   padding: 12px 16px;
   margin: 24px 0 36px;
 }
-.content { max-width: 820px; }
+/* Long unbroken tokens (paths, commands) wrap inside the article instead of
+   widening the page at narrow widths and enlarged text (ULI-L05). */
+.content { max-width: 820px; overflow-wrap: break-word; }
 .content table { width: 100%; border-collapse: collapse; display: block; overflow-x: auto; }
 .content th, .content td { border: 1px solid var(--forma-color-border-subtle); padding: 8px 12px; text-align: left; }
 .content th { background: var(--forma-color-surface-secondary); }

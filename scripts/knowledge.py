@@ -322,11 +322,15 @@ def build(pages: list[Page]) -> None:
     home = ('<span class="eyebrow">One place to start</span><h1>Work across projects with confidence.</h1>'
             '<p class="lede">Find the owner, choose the right path, and follow maintained instructions '
             'without guessing which repository has the answer.</p>' + "".join(sections) +
+            # The page owns the empty state's visibility through a plain wrapper:
+            # Forma 1.0.1 gives .forma-empty-state display: grid, which defeats
+            # the hidden attribute on the pattern's own element.
+            '<div class="empty-results" data-bind-hidden="emptyHidden" hidden>'
             '<forma-empty-state class="forma-component-tag">'
-            '<section class="forma-empty-state" aria-labelledby="empty-title" data-bind-hidden="emptyHidden" hidden>'
+            '<section class="forma-empty-state" aria-labelledby="empty-title">'
             '<div class="forma-empty-state__symbol" aria-hidden="true">□</div>'
             '<h3 id="empty-title">No pages match every search term</h3>'
-            '<p>Remove a term or clear the search to see every page.</p></section></forma-empty-state>')
+            '<p>Remove a term or clear the search to see every page.</p></section></forma-empty-state></div>')
     (DIST / "index.html").write_text(shell("Home", home, cards=index), encoding="utf-8")
 
     index = []

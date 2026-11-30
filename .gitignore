@@ -8,3 +8,7 @@ bin/
 obj/
 installations/.lock
 .ros/locks/
+
+# Playwright UI conformance output (CI uploads it; the committed evidence
+# lives in docs/ui-conformance/)
+test-results/

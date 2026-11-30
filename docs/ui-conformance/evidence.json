@@ -1,0 +1,556 @@
+{
+  "standardVersion": "1.0.0",
+  "repository": "kemiller2002/project-administration",
+  "revision": "265c65d4ad870d7b0482e6e25afbbbb8958ba350",
+  "classification": "site-ui",
+  "surfaces": [
+    {
+      "id": "chrome",
+      "path": "/* (shared header on every page)",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "brand-home",
+          "control": {
+            "role": "link",
+            "name": "Project Knowledge Hub"
+          },
+          "intent": "Go to the home page",
+          "expectedOutcome": "URL becomes /index.html and its level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: brand-home (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: brand-home (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        },
+        {
+          "id": "nav-projects",
+          "control": {
+            "role": "link",
+            "name": "Projects"
+          },
+          "intent": "Show the Projects section of the home page",
+          "expectedOutcome": "URL becomes /index.html#project and the section is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-projects (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-projects (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > chrome/nav-projects is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > chrome/nav-projects is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > chrome/nav-projects is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > chrome/nav-projects is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > chrome/nav-projects is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > chrome/nav-projects is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        },
+        {
+          "id": "nav-how-tos",
+          "control": {
+            "role": "link",
+            "name": "How-tos"
+          },
+          "intent": "Show the How-tos section of the home page",
+          "expectedOutcome": "URL becomes /index.html#how-to and the section is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-how-tos (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-how-tos (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > chrome/nav-how-tos is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > chrome/nav-how-tos is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > chrome/nav-how-tos is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > chrome/nav-how-tos is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > chrome/nav-how-tos is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > chrome/nav-how-tos is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        },
+        {
+          "id": "nav-guides",
+          "control": {
+            "role": "link",
+            "name": "Guided paths"
+          },
+          "intent": "Show the Guided paths section of the home page",
+          "expectedOutcome": "URL becomes /index.html#guide and the section is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-guides (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-guides (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > chrome/nav-guides is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > chrome/nav-guides is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > chrome/nav-guides is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > chrome/nav-guides is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > chrome/nav-guides is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > chrome/nav-guides is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        },
+        {
+          "id": "nav-faqs",
+          "control": {
+            "role": "link",
+            "name": "FAQs"
+          },
+          "intent": "Show the FAQs section of the home page",
+          "expectedOutcome": "URL becomes /index.html#faq and the section is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-faqs (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-faqs (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > chrome/nav-faqs is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > chrome/nav-faqs is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > chrome/nav-faqs is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > chrome/nav-faqs is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > chrome/nav-faqs is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > chrome/nav-faqs is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        },
+        {
+          "id": "nav-reference",
+          "control": {
+            "role": "link",
+            "name": "Reference"
+          },
+          "intent": "Show the Reference section of the home page",
+          "expectedOutcome": "URL becomes /index.html#reference and the section is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-reference (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-reference (tests/ui-conformance/conformance.spec.mjs:151)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > chrome/nav-reference is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > chrome/nav-reference is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > chrome/nav-reference is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > chrome/nav-reference is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > chrome/nav-reference is valid (tests/ui-conformance/conformance.spec.mjs:120)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > chrome/nav-reference is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        },
+        {
+          "id": "search",
+          "control": {
+            "role": "searchbox",
+            "name": "Search the knowledge hub"
+          },
+          "intent": "Find pages by title, topic, project or audience",
+          "expectedOutcome": "On the home page typing filters the cards through the Limen engine and the status reports \"N of 5 pages match\"; on an article page Enter submits to /index.html?q=<query>, which opens with the query applied",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > search > with no query every card shows and the empty state does not (tests/ui-conformance/conformance.spec.mjs:190)",
+            "passed: chromium > conformance.spec.mjs > search > typing on the home page filters the cards and reports the count (tests/ui-conformance/conformance.spec.mjs:198)",
+            "passed: chromium > conformance.spec.mjs > search > a query with no match reports zero matches and shows the empty state (tests/ui-conformance/conformance.spec.mjs:209)",
+            "passed: chromium > conformance.spec.mjs > search > Enter on an article page submits the query to the home page (tests/ui-conformance/conformance.spec.mjs:218)"
+          ],
+          "resetStrategy": "Clear the query (the Clear button on the home page) or reload; nothing persists"
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > every action on /how-tos/add-knowledge.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:246)",
+        "passed: chromium > conformance.spec.mjs > every action on /index.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:246)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    },
+    {
+      "id": "home",
+      "path": "/index.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [
+        {
+          "id": "search-row",
+          "relation": "top-edge",
+          "toleranceCssPx": 1,
+          "targets": [
+            {
+              "role": "searchbox",
+              "name": "Search the knowledge hub"
+            },
+            {
+              "role": "button",
+              "name": "Clear"
+            }
+          ],
+          "rationale": "ULI-L01: The query field and its Clear button share one row in Forma's search control and align at their top edges (declared at 768, 1280px)",
+          "evidence": [
+            "status: pass",
+            "passed: chromium > conformance.spec.mjs > home group search-row at 768px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:103)",
+            "passed: chromium > conformance.spec.mjs > home group search-row at 1280px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:103)"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "clear",
+          "control": {
+            "role": "button",
+            "name": "Clear"
+          },
+          "intent": "Clear the search query",
+          "expectedOutcome": "The query empties, every card shows again, the status returns to \"5 pages\" and Clear is disabled again (it is disabled while the query is empty: there is nothing to clear)",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > search > Clear empties the query, restores every card and disables itself (tests/ui-conformance/conformance.spec.mjs:228)"
+          ],
+          "resetStrategy": "Terminal: an empty query is the initial state"
+        },
+        {
+          "id": "card",
+          "control": {
+            "role": "link",
+            "name": "/^(projects|how-tos|guides|faqs|reference)\\/[^/]+\\.html$/ (href)"
+          },
+          "intent": "Open a knowledge page from its card",
+          "expectedOutcome": "Every card has an accessible name and its href resolves (HTTP 200); each card is clicked and lands on the page whose level-one heading the card names",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: card -> /projects/knowledge-hub.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: card -> /how-tos/add-knowledge.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: card -> /guides/find-the-right-documentation.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: card -> /faqs/where-should-content-live.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: card -> /reference/authoring-guide.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: card -> /projects/knowledge-hub.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: card -> /how-tos/add-knowledge.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: card -> /guides/find-the-right-documentation.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: card -> /faqs/where-should-content-live.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: card -> /reference/authoring-guide.html (tests/ui-conformance/conformance.spec.mjs:162)",
+            "passed: chromium > conformance.spec.mjs > /index.html link destinations > home/card is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /index.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /index.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /index.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /index.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /index.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /index.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /index.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /index.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /index.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > /index.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:88)",
+        "passed: chromium > conformance.spec.mjs > every action on /index.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:246)",
+        "alignment group search-stack (left-edge; not expressible in the schema 1.0.0 relation enum) status pass: ULI-L10: At phone widths Forma's search control stacks Clear under the field, full width, on a shared left edge (declared at 320, 390px); peers searchbox \"Search the knowledge hub\", button \"Clear\"; 2 measurement(s): passed: chromium > conformance.spec.mjs > home group search-stack at 320px > peers align at the left edge (tests/ui-conformance/conformance.spec.mjs:103); passed: chromium > conformance.spec.mjs > home group search-stack at 390px > peers align at the left edge (tests/ui-conformance/conformance.spec.mjs:103)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    },
+    {
+      "id": "project-knowledge-hub",
+      "path": "/projects/knowledge-hub.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "related",
+          "control": {
+            "role": "link",
+            "name": "/^\\.\\.\\/(projects|how-tos|guides|faqs|reference)\\/[^/]+\\.html$/ (href)"
+          },
+          "intent": "Follow a link to a related knowledge page",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > project-knowledge-hub: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > project-knowledge-hub: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html link destinations > project-knowledge-hub/related is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /projects/knowledge-hub.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /projects/knowledge-hub.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /projects/knowledge-hub.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /projects/knowledge-hub.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /projects/knowledge-hub.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /projects/knowledge-hub.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /projects/knowledge-hub.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /projects/knowledge-hub.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /projects/knowledge-hub.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > /projects/knowledge-hub.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:88)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    },
+    {
+      "id": "howto-add-knowledge",
+      "path": "/how-tos/add-knowledge.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "related",
+          "control": {
+            "role": "link",
+            "name": "/^\\.\\.\\/(projects|how-tos|guides|faqs|reference)\\/[^/]+\\.html$/ (href)"
+          },
+          "intent": "Follow a link to a related knowledge page",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > howto-add-knowledge: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > howto-add-knowledge: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html link destinations > howto-add-knowledge/related is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /how-tos/add-knowledge.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /how-tos/add-knowledge.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /how-tos/add-knowledge.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /how-tos/add-knowledge.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /how-tos/add-knowledge.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /how-tos/add-knowledge.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /how-tos/add-knowledge.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /how-tos/add-knowledge.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /how-tos/add-knowledge.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > /how-tos/add-knowledge.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:88)",
+        "passed: chromium > conformance.spec.mjs > every action on /how-tos/add-knowledge.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:246)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    },
+    {
+      "id": "guide-find-documentation",
+      "path": "/guides/find-the-right-documentation.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "related",
+          "control": {
+            "role": "link",
+            "name": "/^\\.\\.\\/(projects|how-tos|guides|faqs|reference)\\/[^/]+\\.html$/ (href)"
+          },
+          "intent": "Follow a link to a related knowledge page",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > guide-find-documentation: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > guide-find-documentation: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html link destinations > guide-find-documentation/related is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /guides/find-the-right-documentation.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /guides/find-the-right-documentation.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /guides/find-the-right-documentation.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /guides/find-the-right-documentation.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /guides/find-the-right-documentation.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /guides/find-the-right-documentation.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /guides/find-the-right-documentation.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /guides/find-the-right-documentation.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /guides/find-the-right-documentation.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > /guides/find-the-right-documentation.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:88)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    },
+    {
+      "id": "faq-where-content-lives",
+      "path": "/faqs/where-should-content-live.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "related",
+          "control": {
+            "role": "link",
+            "name": "/^\\.\\.\\/(projects|how-tos|guides|faqs|reference)\\/[^/]+\\.html$/ (href)"
+          },
+          "intent": "Follow a link to a related knowledge page",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > faq-where-content-lives: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > faq-where-content-lives: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html link destinations > faq-where-content-lives/related is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /faqs/where-should-content-live.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /faqs/where-should-content-live.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /faqs/where-should-content-live.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /faqs/where-should-content-live.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /faqs/where-should-content-live.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /faqs/where-should-content-live.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /faqs/where-should-content-live.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /faqs/where-should-content-live.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /faqs/where-should-content-live.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > /faqs/where-should-content-live.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:88)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    },
+    {
+      "id": "ref-authoring-guide",
+      "path": "/reference/authoring-guide.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "related",
+          "control": {
+            "role": "link",
+            "name": "/^\\.\\.\\/(projects|how-tos|guides|faqs|reference)\\/[^/]+\\.html$/ (href)"
+          },
+          "intent": "Follow a link to a related knowledge page",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > ref-authoring-guide: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > ref-authoring-guide: related (tests/ui-conformance/conformance.spec.mjs:173)",
+            "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html link destinations > ref-authoring-guide/related is valid (tests/ui-conformance/conformance.spec.mjs:120)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /reference/authoring-guide.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /reference/authoring-guide.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /reference/authoring-guide.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /reference/authoring-guide.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /reference/authoring-guide.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /reference/authoring-guide.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /reference/authoring-guide.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:44)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /reference/authoring-guide.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /reference/authoring-guide.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:73)",
+        "passed: chromium > conformance.spec.mjs > /reference/authoring-guide.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:88)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the portal ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Print and PDF geometry (ULI-L12: page edges, breaks, continuation) is not verified here; tests/site/portal.browser.mjs only proves Folio's print layout applies and a PDF renders.",
+        "The portal is built and checked in CI but not deployed; no hosted copy exists to verify."
+      ]
+    }
+  ],
+  "exceptions": [],
+  "notes": "No known upstream defects. Contract visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 (kemiller2002/visual-engineering@8da8fbc). Helpers: @echelon-foundry/forma-conformance 0.1.0 vendored from kemiller2002/forma@f37be16. Generated by npm run ui:conformance against dist/ (python3 scripts/knowledge.py build) with the pinned Forma, Echelon theme, Folio and Limen packages; statuses derive only from executed Playwright tests."
+}
