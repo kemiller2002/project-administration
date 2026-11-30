@@ -20,4 +20,4 @@
 | WI-0009 | Move Aegis 2.0.1 pins to 2.0.2 (WebAssembly detached-capture hang fix) | complete |  | medium |
 | WI-0010 | Upgrade to echelon-current 1.42.0 (Praxis 3.25.0, Ordo 1.20.0, Forma 1.0.1 with the Echelon theme 1.1.0, Folio 0.4.1, Limen 0.9.1) | complete |  | medium |
 | WI-0011 | Upgrade to echelon-current 1.43.0 (Praxis 3.26.0) | complete |  | medium |
-| WI-0012 | Adopt visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance for the knowledge portal (GH-24) | ready |  | medium |
+| WI-0012 | Adopt visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance for the knowledge portal (GH-24) | complete |  | medium |
