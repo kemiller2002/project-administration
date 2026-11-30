@@ -76,17 +76,17 @@ await check("typing filters cards through the engine; clear restores them", asyn
   const total = await visibleCards(page);
   assert.ok(total > 1, "several cards");
   await page.fill("#site-search", "zzzz-no-such-term");
-  await page.locator(".forma-empty-state:not([hidden])").waitFor();
+  await page.locator(".forma-empty-state").waitFor({ state: "visible" });
   assert.equal(await visibleCards(page), 0);
   await page.click(".forma-search__clear");
-  await page.locator(".forma-empty-state[hidden]").waitFor({ state: "attached" });
+  await page.locator(".forma-empty-state").waitFor({ state: "hidden" });
   assert.equal(await visibleCards(page), total);
   assert.equal(await page.inputValue("#site-search"), "");
 });
 
 await check("?q= on the home page seeds the query", async (page) => {
   await page.goto(`${base}/index.html?q=zzzz-no-such-term`);
-  await page.locator(".forma-empty-state:not([hidden])").waitFor();
+  await page.locator(".forma-empty-state").waitFor({ state: "visible" });
   assert.equal(await page.inputValue("#site-search"), "zzzz-no-such-term");
 });
 
@@ -98,7 +98,7 @@ await check("article pages submit search to the home page natively", async (page
   await page.fill("#site-search", "zzzz-no-such-term");
   await page.press("#site-search", "Enter");
   await page.waitForURL(/index\.html\?q=zzzz-no-such-term/);
-  await page.locator(".forma-empty-state:not([hidden])").waitFor();
+  await page.locator(".forma-empty-state").waitFor({ state: "visible" });
 });
 
 await check("Folio lays out the printed article", async (page) => {

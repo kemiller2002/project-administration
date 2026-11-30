@@ -42,7 +42,10 @@ export const SURFACES = Object.freeze([
   { id: "home", path: "/index.html", kind: "catalog", actions: [
     { id: "clear", control: { role: "button", name: "Clear" }, kind: "clear", intent: "Clear the search query", expectedOutcome: "The query empties, every card shows again, the status returns to \"5 pages\" and Clear is disabled again (it is disabled while the query is empty: there is nothing to clear)", resetStrategy: "Terminal: an empty query is the initial state" },
     cardClass
-  ], groups: [] },
+  ], groups: [
+    { id: "search-row", relation: "top-edge", edge: "top", ruleId: "ULI-L01", widths: [768, 1280], peers: [{ role: "searchbox", name: "Search the knowledge hub" }, { role: "button", name: "Clear" }], rationale: "The query field and its Clear button share one row in Forma's search control and align at their top edges" },
+    { id: "search-stack", relation: "left-edge", edge: "left", ruleId: "ULI-L10", widths: [320, 390], peers: [{ role: "searchbox", name: "Search the knowledge hub" }, { role: "button", name: "Clear" }], rationale: "At phone widths Forma's search control stacks Clear under the field, full width, on a shared left edge" }
+  ] },
   ...ROUTES.filter(route => route.kind === "article").map(route =>
     ({ id: route.id, path: route.path, kind: "catalog", actions: [relatedClass], groups: [] }))
 ]);
